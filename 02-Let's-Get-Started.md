@@ -7,9 +7,6 @@
 - Section `07` [Bitrise](https://github.com/igorlamos/udemy-fastlane/wiki/07-Bitrise)
 - Section `08` [Bitrise for iOS](https://github.com/igorlamos/udemy-fastlane/wiki/08-Bitrise-for-iOS)
 - Section `09` [Bitrise for Android](https://github.com/igorlamos/udemy-fastlane/wiki/09-Bitrise-for-Android)
-- Section `10` [Screenshots](https://github.com/igorlamos/udemy-fastlane/wiki/10-Screenshots)
-- Section `11` [Advanced](https://github.com/igorlamos/udemy-fastlane/wiki/11-Advanced)
-- Section `12` [Conclusion](https://github.com/igorlamos/udemy-fastlane/wiki/12-Conclusion)
 
 
 # Section `02` Let's Get Started
