@@ -87,7 +87,7 @@ Install **XCode**
 
 The next steps described in **Manual install** section can be automated using prepared `install.sh` script. Simply run:
 ```bash
-sudo curl -L https://github.com/igorlamos/udemy-fastlane/tools/install.sh | sh
+sudo curl -L https://raw.githubusercontent.com/igorlamos/udemy-fastlane/master/tools/install.sh | sh
 ```
 
 Take a look at the script: [`https://github.com/igorlamos/udemy-fastlane/tools/install.sh`](https://github.com/igorlamos/udemy-fastlane/tools/install.sh)
