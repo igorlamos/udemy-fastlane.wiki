@@ -90,7 +90,7 @@ The next steps described in **Manual install** section can be automated using pr
 sudo curl -L https://raw.githubusercontent.com/igorlamos/udemy-fastlane/master/tools/install.sh | sh
 ```
 
-Take a look at the script: [`https://github.com/igorlamos/udemy-fastlane/tools/install.sh`](https://github.com/igorlamos/udemy-fastlane/tools/install.sh)
+Take a look at the script: [`https://raw.githubusercontent.com/igorlamos/udemy-fastlane/master/tools/install.sh`](https://raw.githubusercontent.com/igorlamos/udemy-fastlane/master/tools/install.sh)
 
 ### Manual install (order matters)
 
